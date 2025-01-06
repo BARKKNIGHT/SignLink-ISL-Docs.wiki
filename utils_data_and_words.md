@@ -1,4 +1,4 @@
-# `data_and_words` 
+# `data_and_words` Function
 
 ## Description
 The `data_and_words` function is used to load dataset paths and their corresponding labels based on a directory structure. Each subdirectory in the provided path is treated as a category (label), and files within the subdirectories are treated as data instances (e.g., video files). The function returns:
