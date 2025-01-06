@@ -41,7 +41,7 @@ train_data, test_data = random_split(data_dict, train_ratio=0.7)
 # test_data: [("cat3.jpg", 0), ("dog2.jpg", 1)]
 ```
 
-#### Implementation
+## Implementation
 ```python
 def random_split(data_dict, train_ratio=0.8, seed=42):
     """
